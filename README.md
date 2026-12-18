@@ -1,8 +1,8 @@
 # Calculator
 
-A simple calculator web app built with HTML, CSS, and vanilla JavaScript. It was my first website, built to practice DOM manipulation and event handling.
+A simple calculator web app built with HTML, CSS, and vanilla JavaScript. It was my first website, built to practice the basics.
 
-<img width="844" height="931" alt="image" src="https://github.com/user-attachments/assets/624fbed4-a18b-403e-abf4-a65a8a8e087a" />
+<img width="844" height="931" alt="image of the calculator website" src="https://github.com/user-attachments/assets/624fbed4-a18b-403e-abf4-a65a8a8e087a" />
 
 
 ## Features
